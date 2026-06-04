@@ -1,0 +1,94 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+nav {
+    background-color: #333;
+    color: #fff;
+    padding: 1rem;
+}
+.container {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+.nav-con {
+    display: flex;
+    justify-content: space-between;
+}
+.logo a {
+    font-size: 2rem;
+    color: #fff;
+    text-decoration: none;
+}
+.menu {
+    display: flex;
+    list-style: none;
+    align-items: center;
+}
+.menu li {
+    margin-left: 2rem;
+}
+.menu li a {
+    font-size: 1.2rem;
+    color: #fff;
+    text-decoration: none;
+}
+section {
+    background-color: #3946d7;
+    color: #fff;
+    padding: 1rem;
+}
+.bg img {
+    width: 100%;
+    height: 60vh;
+    object-fit: cover;
+    object-position: right 20%;
+}
+section {
+    background-color: #fff;
+}
+.hero-con {
+    display: flex;
+    justify-content: space-between;
+}
+.hero-info {
+    padding: 2rem;
+    width: 100%;
+    color: #333;
+}
+.hero-info p {
+    margin: 1rem 0;
+}
+.hero-info .hero-btn{
+    display: inline-block;
+    padding: 1rem;
+    background-color: rgb(37, 194, 246);
+    color: #fff;
+    text-decoration: none;
+}
+.hero-img img {
+    width: 100%
+}
+.blog {
+    padding: 1rem;
+}
+.blog-con {
+    display: flex;
+    justify-content: space-between;
+}
+.blog-item {
+    padding: 1rem;
+    color: #333;
+}
+.blog-item h3 {
+    margin: 1rem 0;
+}
+.blog-con p {
+    margin: 1rem 0;
+}
+.blog-item img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
